@@ -5,6 +5,7 @@
 DressByLona Website is a responsive fashion boutique website designed for a dress rental and custom dress business based in Tirana, Albania. The website showcases the company's services, featured collections, and contact information through a modern and user-friendly interface.
 
 ---
+<img width="1877" height="1018" alt="image" src="https://github.com/user-attachments/assets/fb35a59b-a4e8-4281-884d-0d31070a79b8" />
 
 ## Features
 
